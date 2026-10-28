@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+        <remote name="github" fetch="https://github.com" />
+        <remote name="rpmi" fetch="https://github.com/qc-azarrabi" />
+        <default remote="github" revision="master" />
+
+        <!-- One-hart functional test without dynamic memory isolation. -->
+        <project path="build" name="build.git" remote="rpmi"
+                 revision="f41394f0995e1988a5bde6f486a618a3cb6aad00"
+                 upstream="refs/heads/qemu-riscv64-rpmi" clone-depth="1">
+                <linkfile src="qemu_riscv64_rpmi.mk" dest="build/Makefile" />
+        </project>
+        <project path="linux" name="linux.git" remote="rpmi"
+                 revision="6bd5311149113286017e5152d420811ad3aed39f"
+                 upstream="refs/heads/riscv-rpmi-tee-abi-optee"
+                 clone-depth="1" />
+        <project path="opensbi" name="opensbi.git" remote="rpmi"
+                 revision="0a5f15274d2a477d0577cd880b6a7565c3ebb981"
+                 upstream="refs/heads/riscv-rpmi-tee-abi" clone-depth="1" />
+        <project path="optee_os" name="optee_os.git" remote="rpmi"
+                 revision="46b9e1ecf9a2cd211c1c8aece7954625db9662e0"
+                 upstream="refs/heads/riscv-rpmi-tee-abi" clone-depth="1" />
+
+        <project path="optee_client" name="OP-TEE/optee_client.git"
+                 revision="a9e91b23e7de63897ec306e907107ccc28287764" />
+        <project path="optee_test" name="OP-TEE/optee_test.git"
+                 revision="953c16912391d000e413468cb8a631d5d7ff627f" />
+        <project path="optee_examples" name="linaro-swg/optee_examples.git"
+                 revision="71e8f3f320eef46a9369700bf30b91d67427d535" />
+        <project path="buildroot" name="buildroot/buildroot.git"
+                 revision="refs/tags/2026.02.2" clone-depth="1" />
+        <project path="qemu" name="qemu/qemu.git"
+                 revision="refs/tags/v10.0.0" clone-depth="1" />
+</manifest>
