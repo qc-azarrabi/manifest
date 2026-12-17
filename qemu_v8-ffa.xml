@@ -13,9 +13,9 @@
                 <linkfile src="qemu_v8.mk" dest="build/Makefile" />
         </project>
         <project path="optee_os" name="qc-azarrabi/optee_os.git"
-                 revision="5f44fe983be3c006a131d010f0839a70a1c98254" />
+                 revision="79ee46760d5421155d200ed732efe7ac654d16f1" />
         <project path="optee_test" name="qc-azarrabi/optee_test.git"
-                 revision="1a401710870c35047db2cf66c97503b26707906d" />
+                 revision="7005eeb73cb114f5025923c0c39a6514dc281245" />
         <project path="linux" name="qc-azarrabi/linux.git" clone-depth="1"
                  revision="4dced8de89e503aeed2d69583685568b6dbef14a" />
 
