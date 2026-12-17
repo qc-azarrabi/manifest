@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+        <include name="qemu_v8.xml" />
+
+        <!-- FF-A memory sharing and notification tests under Hafnium -->
+        <remove-project name="OP-TEE/build.git" />
+        <remove-project name="OP-TEE/optee_os.git" />
+        <remove-project name="OP-TEE/optee_test.git" />
+        <remove-project name="linaro-swg/linux.git" />
+
+        <project path="build" name="qc-azarrabi/build.git"
+                 revision="db0dfad74a4d5af669e9b4a199b012816419f3a3">
+                <linkfile src="qemu_v8.mk" dest="build/Makefile" />
+        </project>
+        <project path="optee_os" name="qc-azarrabi/optee_os.git"
+                 revision="5f44fe983be3c006a131d010f0839a70a1c98254" />
+        <project path="optee_test" name="qc-azarrabi/optee_test.git"
+                 revision="1a401710870c35047db2cf66c97503b26707906d" />
+        <project path="linux" name="qc-azarrabi/linux.git" clone-depth="1"
+                 revision="4dced8de89e503aeed2d69583685568b6dbef14a" />
+
+        <project path="qemu" name="qemu/qemu.git" clone-depth="1"
+                 revision="refs/tags/v10.0.0" />
+</manifest>
